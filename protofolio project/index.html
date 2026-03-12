@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rafay Moqeet Ahmad — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Cabinet+Grotesk:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════
+     CURSOR
+════════════════════════════════════════════ -->
+<div class="cursor"      id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+
+<!-- ════════════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="nav-logo">Rafay Moqeet Ahmad</div>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <div class="nav-toggle" id="navToggle" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+
+<!-- ════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-grid-bg"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">Available for work &mdash; 2025</div>
+    <h1 class="hero-name">Rafay<br>Moqeet <em>Ahmad</em></h1>
+    <p class="hero-title">Full-Stack Developer &amp; Creative Technologist</p>
+    <p class="hero-desc">
+      I craft digital experiences where engineering precision meets design
+      intuition. From robust backend systems to pixel-perfect interfaces —
+      I build things that matter.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View Work</a>
+      <a href="#contact"  class="btn btn-outline">Let's Talk</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">Scroll to explore</div>
+  <div class="hero-number">RMA</div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     MARQUEE
+════════════════════════════════════════════ -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item">React</span>
+    <span class="marquee-item">Node.js</span>
+    <span class="marquee-item">TypeScript</span>
+    <span class="marquee-item">Python</span>
+    <span class="marquee-item">PostgreSQL</span>
+    <span class="marquee-item">AWS</span>
+    <span class="marquee-item">Docker</span>
+    <span class="marquee-item">GraphQL</span>
+    <span class="marquee-item">Next.js</span>
+    <span class="marquee-item">Figma</span>
+    <!-- duplicate for seamless loop -->
+    <span class="marquee-item">React</span>
+    <span class="marquee-item">Node.js</span>
+    <span class="marquee-item">TypeScript</span>
+    <span class="marquee-item">Python</span>
+    <span class="marquee-item">PostgreSQL</span>
+    <span class="marquee-item">AWS</span>
+    <span class="marquee-item">Docker</span>
+    <span class="marquee-item">GraphQL</span>
+    <span class="marquee-item">Next.js</span>
+    <span class="marquee-item">Figma</span>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════════ -->
+<section id="about">
+  <!-- Left / sticky -->
+  <div class="about-left reveal">
+    <div class="section-label"><span class="section-number">01</span> About</div>
+    <h2>Building the <em>future</em>,<br>one commit at a time</h2>
+
+    <div class="about-stats">
+      <div class="stat">
+        <div class="stat-number">1+</div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">42</div>
+        <div class="stat-label">Projects Shipped</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">18</div>
+        <div class="stat-label">Happy Clients</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">3</div>
+        <div class="stat-label">Open Source Libs</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right / copy -->
+  <div class="about-text reveal reveal-delay-1">
+    <p>
+      I'm a full-stack developer with a passion for building products that sit
+      at the intersection of powerful engineering and thoughtful design. I
+      believe the best digital experiences feel inevitable — as if they couldn't
+      have been built any other way.
+    </p>
+    <p>
+      My work spans from architecting scalable microservices to crafting
+      delightful UI micro-interactions. I've shipped products used by hundreds
+      of thousands of users, led engineering teams through complex migrations,
+      and built open-source tools adopted by developers worldwide.
+    </p>
+    <p>
+      When I'm not coding, I'm probably reading about type design,
+      experimenting with generative art, or hiking somewhere without cell
+      service.
+    </p>
+  </div>
+</section>
+
+
+
+     <!-- SKILLS -->
+
+<section id="skills">
+  <div class="skills-header reveal">
+    <div class="section-label"><span class="section-number">02</span> Skills</div>
+    <h2>What I <em>bring</em> to the table</h2>
+  </div>
+
+  <div class="skills-grid">
+
+    <div class="skill-card reveal reveal-delay-1">
+      <span class="skill-icon">⚡</span>
+      <div class="skill-name">Frontend Development</div>
+      <div class="skill-bar"><div class="skill-bar-fill" style="width:95%"></div></div>
+      <div class="skill-tags">
+        <span class="tag">React</span>
+        <span class="tag">Next.js</span>
+        <span class="tag">TypeScript</span>
+        <span class="tag">Tailwind</span>
+      </div>
+    </div>
+
+    <div class="skill-card reveal reveal-delay-2">
+      <span class="skill-icon">🔧</span>
+      <div class="skill-name">Backend Engineering</div>
+      <div class="skill-bar"><div class="skill-bar-fill" style="width:90%"></div></div>
+      <div class="skill-tags">
+        <span class="tag">Node.js</span>
+        <span class="tag">Python</span>
+        <span class="tag">Go</span>
+        <span class="tag">REST</span>
+        <span class="tag">GraphQL</span>
+      </div>
+    </div>
+
+    <div class="skill-card reveal reveal-delay-3">
+      <span class="skill-icon">🗄️</span>
+      <div class="skill-name">Database &amp; Storage</div>
+      <div class="skill-bar"><div class="skill-bar-fill" style="width:85%"></div></div>
+      <div class="skill-tags">
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">MongoDB</span>
+        <span class="tag">Redis</span>
+        <span class="tag">S3</span>
+      </div>
+    </div>
+
+    <div class="skill-card reveal reveal-delay-1">
+      <span class="skill-icon">☁️</span>
+      <div class="skill-name">Cloud &amp; DevOps</div>
+      <div class="skill-bar"><div class="skill-bar-fill" style="width:80%"></div></div>
+      <div class="skill-tags">
+        <span class="tag">AWS</span>
+        <span class="tag">Docker</span>
+        <span class="tag">K8s</span>
+        <span class="tag">CI/CD</span>
+      </div>
+    </div>
+
+    <div class="skill-card reveal reveal-delay-2">
+      <span class="skill-icon">🎨</span>
+      <div class="skill-name">UI / UX Design</div>
+      <div class="skill-bar"><div class="skill-bar-fill" style="width:75%"></div></div>
+      <div class="skill-tags">
+        <span class="tag">Figma</span>
+        <span class="tag">Framer</span>
+        <span class="tag">Motion</span>
+      </div>
+    </div>
+
+    <div class="skill-card reveal reveal-delay-3">
+      <span class="skill-icon">🤖</span>
+      <div class="skill-name">AI &amp; ML Integration</div>
+      <div class="skill-bar"><div class="skill-bar-fill" style="width:70%"></div></div>
+      <div class="skill-tags">
+        <span class="tag">LLMs</span>
+        <span class="tag">LangChain</span>
+        <span class="tag">OpenAI</span>
+        <span class="tag">Embeddings</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+     <!-- PROJECTS -->
+<section id="projects">
+  <div class="projects-header reveal">
+    <div class="section-label"><span class="section-number">03</span> Projects</div>
+    <h2>Selected <em>Work</em></h2>
+  </div>
+
+  <!-- Project 01 -->
+  <div class="project-item reveal">
+    <div class="project-num">01</div>
+    <div class="project-info">
+      <div class="project-title">E-commerencr website</div>
+      <div class="project-meta">
+        <!-- <span class="project-type">SaaS Platform</span> -->
+        <span class="project-year">2026</span>
+      </div>
+      <p class="project-desc">
+        "A commerce platform built for high-traffic retail stores, featuring real-time inventory sync, multi-currency checkout, and AI-powered product recommendations."
+
+      </p>
+      <div class="project-tech">
+        <span class="tech-badge">React</span>
+        <span class="tech-badge">Node.js</span>
+        <span class="tech-badge">Server.js</span>
+        <span class="tech-badge">WebSockets</span>
+        <span class="tech-badge">AWS</span>
+      </div>
+      <div class="project-img-inner">
+        <svg width="80%" height="80%" viewBox="0 0 400 200" opacity="0.5">
+          <polyline points="20,160 70,120 120,140 180,60 240,80 300,30 360,50"
+            fill="none" stroke="#2563eb" stroke-width="2"/>
+          <polyline points="20,180 70,160 120,170 180,140 240,150 300,110 360,130"
+            fill="none" stroke="#93c5fd" stroke-width="1.5"/>
+          <circle cx="300" cy="30" r="4" fill="#2563eb"/>
+          <circle cx="180" cy="60" r="3" fill="#2563eb" opacity="0.5"/>
+        </svg>
+      </div>
+    </div>
+    <div class="project-arrow">→</div>
+  </div>
+
+  <!-- Project 02 -->
+  <div class="project-item reveal">
+    <div class="project-num">02</div>
+    <div class="project-info">
+      <div class="project-title">Image Gallery</div>
+      <div class="project-meta">
+        <span class="project-type">Open Source</span>
+        <span class="project-year">2026</span>
+      </div>
+      <p class="project-desc">
+       
+"A responsive image gallery with masonry layouts, full-screen lightbox, and smart album organization."
+      </p>
+      <div class="project-tech">
+        <span class="tech-badge">Next.js</span>
+        <span class="tech-badge">TypeScript</span>
+        <!-- <span class="tech-badge">SQLite</span> -->
+        <span class="tech-badge">Git</span>
+      </div>
+      <div class="project-img-inner">
+        <svg width="75%" height="75%" viewBox="0 0 360 180" opacity="0.5">
+          <rect x="20"  y="20" width="140" height="12" rx="2" fill="#2563eb" opacity="0.8"/>
+          <rect x="20"  y="44" width="100" height="8"  rx="2" fill="#64748b" opacity="0.6"/>
+          <rect x="20"  y="60" width="120" height="8"  rx="2" fill="#64748b" opacity="0.4"/>
+          <rect x="20"  y="76" width="80"  height="8"  rx="2" fill="#64748b" opacity="0.4"/>
+          <rect x="200" y="20" width="140" height="140" rx="4" fill="none" stroke="#2563eb" stroke-width="1" opacity="0.4"/>
+          <circle cx="270" cy="90" r="30" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.4"/>
+        </svg>
+      </div>
+    </div>
+    <div class="project-arrow">→</div>
+  </div>
+
+  <!-- Project 03 -->
+  <div class="project-item reveal">
+    <div class="project-num">03</div>
+    <div class="project-info">
+      <div class="project-title">Solvix</div>
+      <div class="project-meta">
+        <!-- <span class="project-type">FinTech App</span> -->
+        <span class="project-year">2026</span>
+      </div>
+      <p class="project-desc">
+        "Solvix is a smart problem-solving platform that connects users with expert solutions in real time."
+      </p>
+      <div class="project-tech">
+        <span class="tech-badge">React</span>
+        <span class="tech-badge"><Node class="js"></Node></span>
+        <span class="tech-badge">Plaid API</span>
+        <span class="tech-badge">MongoDB</span>
+      </div>
+      <div class="project-img-inner">
+        <svg width="80%" height="80%" viewBox="0 0 400 180" opacity="0.5">
+          <rect x="20"  y="120" width="40" height="50"  rx="2" fill="#dc2626" opacity="0.6"/>
+          <rect x="80"  y="90"  width="40" height="80"  rx="2" fill="#dc2626" opacity="0.4"/>
+          <rect x="140" y="70"  width="40" height="100" rx="2" fill="#2563eb" opacity="0.6"/>
+          <rect x="200" y="50"  width="40" height="120" rx="2" fill="#2563eb" opacity="0.4"/>
+          <rect x="260" y="80"  width="40" height="90"  rx="2" fill="#16a34a" opacity="0.6"/>
+          <rect x="320" y="40"  width="40" height="130" rx="2" fill="#16a34a" opacity="0.7"/>
+        </svg>
+      </div>
+    </div>
+    <div class="project-arrow">→</div>
+  </div>
+
+  <!-- Project 04 -->
+  <div class="project-item reveal">
+    <div class="project-num">04</div>
+    <div class="project-info">
+      <div class="project-title">calculator
+      </div>
+        <span class="project-year">2026</span>
+      </div>
+      <p class="project-desc">
+        A sleek, fully functional calculator with standard and scientific modes, keyboard support, and calculation history."
+      </p>
+      <div class="project-tech">
+        <span class="tech-badge"><Html:5></Html:5></span>
+        <span class="tech-badge">CSS</span>
+        <span class="tech-badge">Javascript</span>
+        <span class="tech-badge">Stripe</span>
+      </div>
+    </div>
+    <div class="project-arrow">→</div>
+  </div>
+
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     RESUME
+════════════════════════════════════════════ -->
+<section id="resume">
+  <div class="resume-inner">
+
+    <div class="reveal">
+      <div class="section-label"><span class="section-number">04</span> Resume</div>
+      <h2>Experience &amp; <em>Education</em></h2>
+    </div>
+
+    <div class="resume-cols">
+
+      
+
+      <!-- Education & Certs -->
+      <div>
+        <div class="resume-col-title reveal">Education &amp; Certs</div>
+
+        <div class="timeline-item reveal reveal-delay-1">
+          <div class="timeline-date">2022-2026</div>
+          <div class="timeline-role">B.S. Information Technology</div>
+          <div class="timeline-company">UC Berkeley — Berkeley, CA</div>
+          <div class="timeline-desc">
+            Specialized in Human-Computer Interaction and Distributed Systems.
+            Dean's List, 3.9 GPA.
+          </div>
+        </div>
+
+        <div class="timeline-item reveal reveal-delay-2">
+          <div class="timeline-date">2023</div>
+          <div class="timeline-role">AWS Solutions Architect</div>
+          <div class="timeline-company">Amazon Web Services</div>
+          <div class="timeline-desc">
+            Professional level certification. Specialization in serverless
+            architectures and high-availability systems.
+          </div>
+        </div>
+
+        <div class="timeline-item reveal reveal-delay-3">
+          <div class="timeline-date">2022</div>
+          <div class="timeline-role">Google Cloud Professional</div>
+          <div class="timeline-company">Google</div>
+          <div class="timeline-desc">
+            Data Engineering and ML specialization. Hands-on capstone projects
+            in BigQuery and Vertex AI.
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /.resume-cols -->
+
+    <div class="resume-download reveal">
+      <p>Want the full picture? Download my complete resume.</p>
+      <a href="#" class="btn btn-primary"
+         onclick="alert('Resume download would trigger here!'); return false;">
+        Download CV (c:\Users\Fast Computers\OneDrive\Documents\Desktop\Rafay Moqeet  CV.pdf)
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════════ -->
+<section id="contact">
+  <div class="contact-inner">
+
+    <div class="reveal">
+      <div class="section-label"><span class="section-number">05</span> Contact</div>
+    </div>
+    <h2 class="contact-big reveal">
+      Let's build<br>something <em>great</em><br>together.
+    </h2>
+
+    <div class="contact-grid">
+
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="Enter your Name" required>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="Enter your Email" required>
+        </div>
+        <div class="form-group">
+          <label>Project Brief</label>
+          <textarea placeholder="Tell me about your project..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">
+          <span>Send Message →</span>
+        </button>
+      </form>
+
+      <div class="reveal reveal-delay-2">
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <span class="contact-info-label">Email</span>
+            <a href="mailto:rafay@ahmad.dev" class="contact-info-value">rafay5584@gmail.com</a>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-info-label">Location</span>
+            <span class="contact-info-value">Lahore,Pakistan</span>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-info-label">Availability</span>
+            <span class="contact-info-value" style="color:var(--green)">● Open to work</span>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-info-label">Response Time</span>
+            <span class="contact-info-value">Within 24 hours</span>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="#" class="social-link" title="GitHub">GH</a>
+          <a href="#" class="social-link" title="LinkedIn">LI</a>
+          <a href="#" class="social-link" title="Twitter / X">TW</a>
+          <a href="#" class="social-link" title="Dribbble">DR</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer>
+  <span>© 2025 Rafay Moqeet Ahmad — Crafted with precision</span>
+  <span>Lahore, Pakistan;
+    <a href="rafay5584@gmail.com">rafay5584@gmail.com</a>
+  </span>
+</footer>
+
+
+<!-- Scripts -->
+<script src="main.js"></script>
+</body>
+</html>
